@@ -24,55 +24,67 @@ body{
 
 .header{
     grid-area: hd;
-    background-color: var(--bubblegum-pink);
-    font-size:30px;
-    width: 100%;
-    height: 100%;
     display:flex;
     justify-content: center;
     align-items:center;
-    text-decoration: none;
-    color: var(--pastel-pink);
-    border-radius: 5px;
-    border: 2px solid;
     transform:scale(1);
 }
 .header:hover{
     transform:scale(1.01);
 }
+.header-img
+{
+    height: 120%;
+}
 
 nav{
     grid-area: nv;
-    background-color: var(--bubblegum-pink);
+    margin: 15px;
+    background-color: var(--pastel-pink );
     display:flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
     border: 2px solid;
-    border-color: var(--pastel-pink);
+    border-color: var(--bubblegum-pink);
     border-radius: 5px;
+    padding: 0px;
+}
+
+.navImg
+{
+    height: 9vh;
+}
+.navImg:hover{
+    height: 10vh;
 }
 
 .nvButton{
-    margin: 70px;
-    text-decoration: none;
-    color: var(--pastel-pink);
+    margin: 9vw;
+}
+
+.hamburgerButton{
+    background-color: transparent;
+    border:none;
 }
 
 .sidebarLeft{
     grid-area: sl;
-    background-color: var(--icy-blue);
+    background-color: var(--bubblegum-pink);
 }
 
 .sidebarRight{
     grid-area: sr;
+    background-color: var(--bubblegum-pink);
 }
 
 .article1{
     grid-area: a1;
+    background-color: var(--bubblegum-pink);
 }
 .article2{
-    grid-area: a1;
+    grid-area: a2;
+    background-color: var(--bubblegum-pink);
 }
 
 footer{
