@@ -1,4 +1,7 @@
-
+@font-face {
+    font-family: 'wobbles';
+    src: url('../misc/WOBBLES_.ttf');
+}
 
 body{
     --deep-lilac: #7e57c2ff;
@@ -17,7 +20,7 @@ body{
     "ft ft ft";
     margin: 20px;
     gap: 10px;
-    background-color: var(--deep-lilac);
+    background-color: var(--gunmetal);
     border: 2px;
     border-radius: 2px;
 }
@@ -71,17 +74,87 @@ nav{
 .sidebarLeft{
     grid-area: sl;
     background-color: var(--bubblegum-pink);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .sidebarRight{
     grid-area: sr;
     background-color: var(--bubblegum-pink);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.art2Img{
+    height: 100%;
+    width: 30%;
+    object-fit: cover;
+    object-position: 100% 100%;
 }
 
 .article1{
     grid-area: a1;
-    background-color: var(--bubblegum-pink);
+    background-color: var(--pastel-pink);
 }
+.marquee {
+    overflow: hidden;
+    width: 100%;
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      black 10%,
+      black 90%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      black 10%,
+      black 90%,
+      transparent 100%
+    );
+  }
+  .marquee_header {
+    font-size: 35px;
+    font-weight: 800;
+    font-family: wobbles;
+    color: var(--deep-lilac);
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .marquee__inner {
+    display: flex;
+    width: max-content;
+    animation: marquee 15s linear infinite;
+  }
+  
+  .marquee__group {
+    display: flex;
+  }
+  
+  .marquee__group span {
+    margin: 0 1.5rem;
+    white-space: nowrap;
+    background: var(--pastel-pink);
+    color: var(--bubblegum-pink);
+    border: solid;
+    border-color: var(--bubblegum-pink);
+    padding: 4px 16px 4px 12px;
+    border-radius: 6px;
+    font-size: 1.2rem;
+  }
+  
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+  
 .article2{
     grid-area: a2;
     background-color: var(--bubblegum-pink);
