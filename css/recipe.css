@@ -1,0 +1,90 @@
+@font-face {
+    font-family: 'wobbles';
+    src: url('../misc/WOBBLES_.ttf');
+}
+
+body{
+    --deep-lilac: #7e57c2ff;
+    --pastel-pink: #ffbeccff;
+    --icy-blue: #b2e4ffff;
+    --bubblegum-pink: #ea526fff;
+    --gunmetal: #2e3532ff;
+
+    display:grid;
+    grid-template-rows: 50px 900px 70px;
+    grid-template-columns: 0.5fr 0.5fr 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+    "hd hd nv nv nv nv"
+    "hs hs hs mn mn mn"
+    "ft ft ft ft ft ft";
+    margin: 20px;
+    gap: 10px;
+    background-image: url("../img/bubbleBackground.jpg");
+    background-size: cover;
+    border: 2px;
+    border-radius: 2px;
+}
+
+.header{
+    grid-area: hd;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    transform:scale(1);
+}
+.header:hover{
+    transform:scale(1.01);
+}
+.header-img
+{
+    height: 120%;
+}
+
+nav{
+    grid-area: nv;
+    margin: 15px;
+    background-color: var(--pastel-pink );
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid;
+    border-color: var(--bubblegum-pink);
+    border-radius: 5px;
+    padding: 0px;
+}
+
+.navImg
+{
+    height: 9vh;
+}
+.navImg:hover{
+    height: 10vh;
+}
+
+.nvButton{
+    margin: 9vw;
+}
+
+.hamburgerButton{
+    background-color: transparent;
+    border:none;
+}
+
+.history{
+  grid-area: hs;
+  background-color: var(--pastel-pink);
+  padding: 50px;
+}
+.recipe{
+  grid-area: mn;
+  background-color: var(--pastel-pink);
+  padding: 50px;
+}
+
+footer{
+    grid-area: ft;
+    background-color: var(--pastel-pink);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: var(--gunmetal);
+}
